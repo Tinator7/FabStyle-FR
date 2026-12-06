@@ -1,0 +1,45 @@
+name: Signaler un problème
+description: Texte non traduit, faute, texte coupé, bug…
+title: "[Problème] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type de problème
+      options:
+        - Texte pas traduit (anglais / japonais)
+        - Faute d'orthographe / traduction bizarre
+        - Texte qui dépasse ou est coupé
+        - Image mal retouchée
+        - Crash / le jeu plante
+        - Autre
+    validations:
+      required: true
+  - type: textarea
+    id: ou
+    attributes:
+      label: Où dans le jeu ?
+      description: Menu, boutique, événement, mois…
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Détails
+      description: Ce qui est écrit, et ce que ça devrait dire si tu sais.
+  - type: textarea
+    id: capture
+    attributes:
+      label: Capture d'écran
+      description: Glisse ton image ici (fortement conseillé).
+  - type: input
+    id: support
+    attributes:
+      label: Émulateur / console
+      placeholder: "Azahar 2121, 3DS + Luma…"
+  - type: input
+    id: version
+    attributes:
+      label: Version du patch
+      placeholder: "v1.0"
