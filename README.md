@@ -1,6 +1,6 @@
 # FabStyle — Traduction française
 
-Patch de traduction française pour **FabStyle** (3DS, Japon), basé sur le patch de traduction anglaise.
+Patch de traduction française pour **FabStyle** (3DS, Japon), basé sur le patch anglais [FabStyle English](https://github.com/No-Check9467/FabStyle-English) de No-Check9467.
 
 ## Ce qui est traduit
 - Tous les textes du jeu (dialogues, menus, objets, mails…)
@@ -13,7 +13,7 @@ Patch de traduction française pour **FabStyle** (3DS, Japon), basé sur le patc
 - L'émulateur **Azahar** (ou une 3DS avec Luma3DS)
 
 ## Installation (Azahar)
-1. Télécharge le zip dans [Releases](../../releases).
+1. Télécharge `FabStyle_FR_v0.9.rar` dans [Releases](../../releases).
 2. Dans Azahar : clic droit sur FabStyle → **Ouvrir l'emplacement des mods**.
 3. Extrais le dossier `0004000000071D00` dedans (tu dois avoir `...\mods\0004000000071D00\romfs` et `...\exefs`).
 4. Lance le jeu.
@@ -26,5 +26,7 @@ Patch de traduction française pour **FabStyle** (3DS, Japon), basé sur le patc
 Texte pas traduit, faute, texte qui dépasse, crash… → ouvre un ticket dans [Issues](../../issues/new/choose) avec une capture d'écran si possible.
 
 ## Crédits
-- Traduction anglaise : l'équipe du patch anglais de FabStyle (à compléter)
+- Patch anglais : **No-Check9467** — [FabStyle English](https://github.com/No-Check9467/FabStyle-English). Ce patch français est construit sur leur travail (textes, patch du code, images, sous-titres des vidéos). Un énorme merci !
 - Traduction française : Tinator
+
+*FabStyle est © Koei Tecmo Games. Projet de fans non officiel, sans lien avec Koei Tecmo.*
